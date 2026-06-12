@@ -5121,6 +5121,8 @@ def _member_continue_kwargs_from_run_context(run_context: Optional[RunContext]) 
         kwargs["metadata"] = run_context.metadata
     if run_context.knowledge_filters is not None:
         kwargs["knowledge_filters"] = run_context.knowledge_filters
+    if run_context is not None:
+        kwargs["run_context"] = run_context
     return kwargs
 
 
